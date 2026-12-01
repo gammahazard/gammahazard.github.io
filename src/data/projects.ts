@@ -2,7 +2,6 @@ import type { ImageMetadata } from "astro";
 import visionDashboard from "../assets/projects/vision-labs-dashboard.png";
 import locateDetection from "../assets/projects/locate-detection.png";
 import groundworkEditor from "../assets/projects/groundwork-editor.jpg";
-import vitrineToken from "../assets/projects/vitrine-token.png";
 import harvesterRig from "../assets/projects/harvester-rig.jpg";
 
 export type Media =
@@ -79,24 +78,6 @@ export const featured: Project[] = [
     order: 3,
   },
   {
-    slug: "vitrine",
-    title: "Vitrine",
-    oneLiner: "Live marketplace and archive for NFT collections.",
-    blurb:
-      "Live prices, order-book depth, and per-trait floors for collections on Robinhood Chain, with every token rendered in 3D as the physical card it could become. A paid-listing product built so a missing upstream degrades a panel, never the page.",
-    tags: ["Next.js", "React Three Fiber", "wagmi / viem", "Python", "OpenSCAD"],
-    hardware:
-      "The cards are real: a Python pipeline traces each token's art, emits OpenSCAD, and builds multi-material 3MF plates for a Bambu printer.",
-    note: "Code private — live site linked.",
-    demo: "https://vitrine-market.vercel.app",
-    media: {
-      kind: "image",
-      src: vitrineToken,
-      alt: "Vitrine token page for NTRPY #990: the 3D card with its pixel-art mark beside live price, best offer, and trait table.",
-    },
-    order: 4,
-  },
-  {
     slug: "harvester",
     title: "Harvester OT/ICS Testbed",
     oneLiner: "Hands-on industrial control-systems security rig.",
@@ -111,7 +92,7 @@ export const featured: Project[] = [
       src: harvesterRig,
       alt: "The Harvester testbed on a workbench: Siemens S7-1200 PLC, orange Kunbus RevPi, relay banks, fans, and a green industrial stack light.",
     },
-    order: 5,
+    order: 4,
   },
   {
     slug: "sound-sensor",
@@ -127,7 +108,7 @@ export const featured: Project[] = [
       variant: "waveform",
       alt: "Stylised audio waveform representing real-time sound analysis.",
     },
-    order: 6,
+    order: 5,
   },
 ];
 

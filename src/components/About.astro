@@ -8,7 +8,6 @@ import { site } from "../data/site";
     </h2>
     <div class="mt-6 space-y-4 text-[14px] leading-relaxed text-muted">
       {site.bio.map((p) => <p>{p}</p>)}
-      <p class="text-faint" set:html={site.earlierWork}></p>
     </div>
   </div>
   <div class="md:pt-11">
